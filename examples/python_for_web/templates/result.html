@@ -1,0 +1,17 @@
+{% extends 'layout.html' %}
+{% block content %}
+<div class="container" dir="rtl">
+    <h1>نتیجه تحلیل متن</h1>
+    <p>تعداد کاراکترها: <strong>{{ char_count }}</strong></p>
+    <p>تعداد کلمات: <strong>{{ word_count }}</strong></p>
+    {% if top_words %}
+    <h3>پرتکرارترین کلمات:</h3>
+    <ul>
+        {% for word, count in top_words %}
+        <li>{{ word }}: {{ count }} بار</li>
+        {% endfor %}
+    </ul>
+    {% endif %}
+    <p><a href="/post">تحلیل متن جدید</a></p>
+</div>
+{% endblock %}

@@ -1,0 +1,14 @@
+{% extends 'layout.html' %}
+{% block content %}
+<div class="container" dir="rtl">
+    <h1>تحلیلگر متن</h1>
+    <form action="/post" method="POST">
+        <div>
+            <textarea rows="12" name="content" placeholder="متن فارسی یا انگلیسی خود را اینجا وارد کنید..." autofocus></textarea>
+        </div>
+        <div>
+            <input type="submit" class="btn" value="تحلیل متن" />
+        </div>
+    </form>
+</div>
+{% endblock %}
