@@ -4,13 +4,13 @@
   <br><br>
 
   <a href="./lessons/01_introduction.md">
-    <img src="https://img.shields.io/badge/شروع_دوره-روز_اول-2563EB?style=for-the-badge&logo=python&logoColor=white" alt="شروع دوره">
+    <img src="https://img.shields.io/badge/Start-Day_01-2563EB?style=for-the-badge&logo=python&logoColor=white" alt="Start Day 01">
   </a>
   <img src="https://img.shields.io/badge/Python-3.12+-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.12+">
-  <img src="https://img.shields.io/badge/زبان-کاملاً_فارسی-10B981?style=for-the-badge" alt="کاملاً فارسی">
-  <img src="https://img.shields.io/badge/تعداد_درس‌ها-۳۰_درس_کامل-F59E0B?style=for-the-badge" alt="۳۰ درس کامل">
+  <img src="https://img.shields.io/badge/Language-Persian-10B981?style=for-the-badge" alt="Language: Persian">
+  <img src="https://img.shields.io/badge/Lessons-30_Days-F59E0B?style=for-the-badge" alt="30 Lessons">
   <a href="https://github.com/Asabeneh/30-Days-Of-Python">
-    <img src="https://img.shields.io/badge/منبع_اصلی-Asabeneh/30--Days--Of--Python-181717?style=for-the-badge&logo=github" alt="منبع اصلی">
+    <img src="https://img.shields.io/badge/Source-Asabeneh%2F30--Days--Of--Python-181717?style=for-the-badge&logo=github" alt="Source: Asabeneh/30-Days-Of-Python">
   </a>
 </div>
 
