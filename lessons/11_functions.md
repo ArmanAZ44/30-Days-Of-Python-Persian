@@ -1,7 +1,7 @@
 <div align="center">
   <img src="../assets/lesson_banner.png" alt="۳۰ روز یادگیری پایتون" width="100%" />
   <h1>روز 11: توابع (Functions)</h1>
-  <p><sub>نسخه فارسی بهبودیافته بر پایه <a href="https://github.com/Asabeneh/30-Days-Of-Python">30-Days-Of-Python</a> اثر Asabeneh Yetayeh · به‌روزرسانی‌شده برای Python 3.14+</sub></p>
+  <p><sub>نسخه فارسی بهبودیافته بر پایه <a href="https://github.com/Asabeneh/30-Days-Of-Python">30-Days-Of-Python</a> اثر Asabeneh Yetayeh · به‌روزرسانی‌شده برای Python 3.15.3</sub></p>
 </div>
 
 <div align="center" dir="rtl">
@@ -552,6 +552,34 @@ class UserProfile:
 
 print(annotationlib.get_annotations(find_user, format=annotationlib.Format.VALUE))
 # {'user_id': <class 'int'>, 'return': <class '__main__.UserProfile'> | None}
+```
+
+---
+
+---
+
+<div dir="rtl" align="right">
+
+**🆕 جدید در پایتون ۳.۱۵ — نوع داخلی `sentinel` (PEP 661):**
+
+وقتی مقدار `None` خودش یک ورودی معتبر است و می‌خواهید آن را از «آرگومان ارسال نشده» تفکیک کنید، به‌جای ترفند قدیمی `_MISSING = object()` اکنون نوع داخلی `sentinel` را داریم که نمایش خوانا دارد، در Type Hintها با `|` کار می‌کند و هنگام `copy`/pickle شدن هویتش حفظ می‌شود:
+
+</div>
+
+```python
+MISSING = sentinel("MISSING")
+
+def set_timeout(value: int | None | MISSING = MISSING) -> None:
+    if value is MISSING:
+        print("تغییری داده نشد (مقدار پیش‌فرض)")
+    elif value is None:
+        print("محدودیت زمانی غیرفعال شد")
+    else:
+        print(f"محدودیت زمانی: {value} ثانیه")
+
+set_timeout()      # تغییری داده نشد
+set_timeout(None)  # محدودیت زمانی غیرفعال شد
+set_timeout(30)    # محدودیت زمانی: 30 ثانیه
 ```
 
 ---

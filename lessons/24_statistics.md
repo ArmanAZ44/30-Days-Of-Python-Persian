@@ -1,7 +1,7 @@
 <div align="center">
   <img src="../assets/lesson_banner.png" alt="۳۰ روز یادگیری پایتون" width="100%" />
   <h1>روز 24: آمار و NumPy</h1>
-  <p><sub>نسخه فارسی بهبودیافته بر پایه <a href="https://github.com/Asabeneh/30-Days-Of-Python">30-Days-Of-Python</a> اثر Asabeneh Yetayeh · به‌روزرسانی‌شده برای Python 3.14+</sub></p>
+  <p><sub>نسخه فارسی بهبودیافته بر پایه <a href="https://github.com/Asabeneh/30-Days-Of-Python">30-Days-Of-Python</a> اثر Asabeneh Yetayeh · به‌روزرسانی‌شده برای Python 3.15.3</sub></p>
 </div>
 
 <div align="center" dir="rtl">
@@ -1507,6 +1507,22 @@ plt.show()
 </td>
 </tr>
 </table>
+
+</div>
+
+---
+
+<div dir="rtl" align="right">
+
+**🆕 نکته پایتون ۳.۱۵ — زیرماژول جدید `math.integer` (PEP 791):**
+
+پایتون ۳.۱۵ زیرماژول `math.integer` را برای عملیات تخصصی ریاضی روی اعداد صحیح به کتابخانه استاندارد اضافه کرده است.
+
+</div>
+
+---
+
+<div dir="rtl">
 
 ## 💻 تمرین‌ها: روز ۲۴
 

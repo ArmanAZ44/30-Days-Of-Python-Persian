@@ -1,7 +1,7 @@
 <div align="center">
   <img src="../assets/lesson_banner.png" alt="۳۰ روز یادگیری پایتون" width="100%" />
   <h1>روز 12: ماژول‌ها (Modules)</h1>
-  <p><sub>نسخه فارسی بهبودیافته بر پایه <a href="https://github.com/Asabeneh/30-Days-Of-Python">30-Days-Of-Python</a> اثر Asabeneh Yetayeh · به‌روزرسانی‌شده برای Python 3.14+</sub></p>
+  <p><sub>نسخه فارسی بهبودیافته بر پایه <a href="https://github.com/Asabeneh/30-Days-Of-Python">30-Days-Of-Python</a> اثر Asabeneh Yetayeh · به‌روزرسانی‌شده برای Python 3.15.3</sub></p>
 </div>
 
 <div align="center" dir="rtl">
@@ -329,6 +329,26 @@ print(randint(5, 20)) # یک عدد صحیح تصادفی بین [5, 20] به ص
 ```python
 if __name__ == "__main__":
   print("این فایل به‌صورت مستقیم اجرا شده است.")
+```
+
+---
+
+---
+
+<div dir="rtl" align="right">
+
+**🆕 جدید در پایتون ۳.۱۵ — واردکردن تنبل یا `lazy import` (PEP 810):**
+
+برای سریع‌تر کردن شروع برنامه‌ها (مخصوصاً ابزارهای CLI)، پایتون ۳.۱۵ کلیدواژه نرم `lazy` را معرفی کرده است تا ماژول **فقط هنگام اولین استفاده واقعی** بارگذاری شود. توجه کنید: `lazy import` فقط در **سطح بالای ماژول** مجاز است (داخل تابع، کلاس یا `try` خطای `SyntaxError` می‌دهد) و `lazy from x import *` مجاز نیست. اگر کتابخانه‌تان باید روی پایتون قدیمی‌تر هم اجرا شود، می‌توانید لیست نام ماژول‌ها را در متغیر `__lazy_modules__` قرار دهید.
+
+</div>
+
+```python
+lazy import json
+lazy from pathlib import Path
+
+print("برنامه خیلی سریع شروع شد!")  # json و pathlib هنوز بارگذاری نشده‌اند
+data = json.loads('{"python": "3.15.3"}')  # اینجا بارگذاری انجام می‌شود
 ```
 
 ---

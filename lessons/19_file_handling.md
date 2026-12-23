@@ -1,7 +1,7 @@
 <div align="center">
   <img src="../assets/lesson_banner.png" alt="۳۰ روز یادگیری پایتون" width="100%" />
   <h1>روز 19: کار با فایل‌ها (JSON, CSV, XML)</h1>
-  <p><sub>نسخه فارسی بهبودیافته بر پایه <a href="https://github.com/Asabeneh/30-Days-Of-Python">30-Days-Of-Python</a> اثر Asabeneh Yetayeh · به‌روزرسانی‌شده برای Python 3.14+</sub></p>
+  <p><sub>نسخه فارسی بهبودیافته بر پایه <a href="https://github.com/Asabeneh/30-Days-Of-Python">30-Days-Of-Python</a> اثر Asabeneh Yetayeh · به‌روزرسانی‌شده برای Python 3.15.3</sub></p>
 </div>
 
 <div align="center" dir="rtl">
@@ -547,6 +547,18 @@ print(zstd.decompress(compressed)[:30].decode("utf-8", errors="ignore"))
 # Path("notes.txt").copy("notes_backup.txt")
 # Path("notes_backup.txt").move("archive/notes_backup.txt")
 ```
+
+---
+
+---
+
+<div dir="rtl" align="right">
+
+**🆕 جدید در پایتون ۳.۱۵ — خبر فوق‌العاده برای فارسی‌زبانان: `UTF-8` پیش‌فرض شد! (PEP 686)**
+
+از پایتون ۳.۱۵ به بعد، `open()`، `Path.read_text()` و سایر عملیات متنی روی **همه سیستم‌عامل‌ها (از جمله ویندوز)** به‌صورت پیش‌فرض از انکودینگ **`UTF-8`** استفاده می‌کنند و دیگر وابسته به locale سیستم نیستند! با این حال، اگر قرار است کدتان روی پایتون ۳.۱۴ یا قدیمی‌تر هم اجرا شود، همچنان نوشتن صریح `encoding="utf-8"` بهترین عادت است. همچنین در پایتون ۳.۱۵ متد منسوخ `pathlib.PurePath.is_reserved()` حذف شده و در `json.loads()` می‌توانید از `object_pairs_hook=frozendict` برای ساخت داده JSON تغییرناپذیر استفاده کنید.
+
+</div>
 
 ---
 

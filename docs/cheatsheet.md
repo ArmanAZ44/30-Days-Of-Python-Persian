@@ -231,6 +231,37 @@ packed = zstd.compress(b"hello python 3.14")
 
 <div dir="rtl">
 
+## ۱۱. ویژگی‌های کلیدی جدید در پایتون ۳.۱۵.۳
+
+![۶ ویژگی شاخص پایتون ۳.۱۵.۳](../assets/python_315_features.png)
+
+</div>
+
+```python
+# 1) واردکردن تنبل ماژول‌ها در سطح بالای فایل (PEP 810)
+lazy import json
+lazy from pathlib import Path
+
+# 2) دیکشنری تغییرناپذیر و قابل هش (PEP 814)
+cfg = frozendict({"lang": "fa", "version": "3.15.3"})
+
+# 3) نشانه یکتا به‌جای object() (PEP 661)
+MISSING = sentinel("MISSING")
+
+# 4) Unpacking در Comprehensionها (PEP 798)
+flat = [*row for row in [[1, 2], [3, 4]]]      # [1, 2, 3, 4]
+merged = {**d for d in [{"a": 1}, {"b": 2}]}   # {'a': 1, 'b': 2}
+
+# 5) UTF-8 پیش‌فرض در همه سیستم‌ها (PEP 686)
+# text = open("persian.txt").read()  # بدون نیاز به encoding در 3.15+
+
+# 6) پروفایلر آماری Tachyon (PEP 799)
+# python3 -m profiling.sampling run app.py
+# python3 -m profiling.sampling attach <PID> --live
+```
+
+<div dir="rtl">
+
 ---
 
 [→ بازگشت به فهرست دوره](../README.md)

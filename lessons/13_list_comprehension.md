@@ -1,7 +1,7 @@
 <div align="center">
   <img src="../assets/lesson_banner.png" alt="۳۰ روز یادگیری پایتون" width="100%" />
   <h1>روز 13: List Comprehension و توابع lambda</h1>
-  <p><sub>نسخه فارسی بهبودیافته بر پایه <a href="https://github.com/Asabeneh/30-Days-Of-Python">30-Days-Of-Python</a> اثر Asabeneh Yetayeh · به‌روزرسانی‌شده برای Python 3.14+</sub></p>
+  <p><sub>نسخه فارسی بهبودیافته بر پایه <a href="https://github.com/Asabeneh/30-Days-Of-Python">30-Days-Of-Python</a> اثر Asabeneh Yetayeh · به‌روزرسانی‌شده برای Python 3.15.3</sub></p>
 </div>
 
 <div align="center" dir="rtl">
@@ -190,6 +190,32 @@ print(two_power_of_five)  # 32
 </td>
 </tr>
 </table>
+
+</div>
+
+---
+
+<div dir="rtl" align="right">
+
+**🆕 جدید در پایتون ۳.۱۵ — Unpacking داخل Comprehensionها (PEP 798):**
+
+در پایتون ۳.۱۵ می‌توانید از `*` و `**` مستقیماً داخل List/Set/Dict Comprehension و Generator Expression استفاده کنید؛ مثلاً برای پهن‌کردن (flatten) لیست تودرتو یا ادغام دیکشنری‌ها دیگر نیازی به حلقه‌های تودرتوی برعکس یا `itertools.chain` نیست:
+
+</div>
+
+```python
+matrix = [[1, 2], [3, 4], [5]]
+flat = [*row for row in matrix]
+print(flat)  # [1, 2, 3, 4, 5]
+
+dicts = [{"a": 1}, {"b": 2}, {"c": 3}]
+merged = {**d for d in dicts}
+print(merged)  # {'a': 1, 'b': 2, 'c': 3}
+```
+
+---
+
+<div dir="rtl">
 
 ## 💻 تمرین‌ها: روز ۱۳
 

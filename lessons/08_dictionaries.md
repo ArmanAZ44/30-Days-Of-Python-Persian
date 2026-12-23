@@ -1,7 +1,7 @@
 <div align="center">
   <img src="../assets/lesson_banner.png" alt="۳۰ روز یادگیری پایتون" width="100%" />
   <h1>روز 08: دیکشنری‌ها (Dictionaries)</h1>
-  <p><sub>نسخه فارسی بهبودیافته بر پایه <a href="https://github.com/Asabeneh/30-Days-Of-Python">30-Days-Of-Python</a> اثر Asabeneh Yetayeh · به‌روزرسانی‌شده برای Python 3.14+</sub></p>
+  <p><sub>نسخه فارسی بهبودیافته بر پایه <a href="https://github.com/Asabeneh/30-Days-Of-Python">30-Days-Of-Python</a> اثر Asabeneh Yetayeh · به‌روزرسانی‌شده برای Python 3.15.3</sub></p>
 </div>
 
 <div align="center" dir="rtl">
@@ -424,6 +424,30 @@ print(values)     # dict_values(['value1', 'value2', 'value3', 'value4'])
 defaults = {"lang": "fa", "theme": "dark"}
 user_prefs = {"theme": "light"}
 config = defaults | user_prefs  # {'lang': 'fa', 'theme': 'light'}
+```
+
+---
+
+---
+
+<div dir="rtl" align="right">
+
+**🆕 جدید در پایتون ۳.۱۵ — نوع داخلی `frozendict` (PEP 814):**
+
+پایتون ۳.۱۵ بالاخره شریک تغییرناپذیرِ دیکشنری را (مشابه `frozenset` برای مجموعه‌ها) به‌صورت داخلی اضافه کرد! `frozendict` ترتیب درج را حفظ می‌کند، در برابر تغییر خطای `TypeError` می‌دهد، تا زمانی که کلیدها و مقدارها قابل هش باشند **خودش هم hashable است** (می‌تواند کلید دیکشنری یا عضو `set` باشد)، و هنگام مقایسه `==` به ترتیب کلیدها حساس نیست. نکته مهم: `frozendict` زیرکلاس `dict` **نیست**؛ برای بررسی عمومی از `isinstance(x, collections.abc.Mapping)` استفاده کنید.
+
+</div>
+
+```python
+from collections.abc import Mapping
+
+config = frozendict({"lang": "fa", "theme": "dark"})
+print(config["lang"])                   # fa
+print(isinstance(config, dict))         # False
+print(isinstance(config, Mapping))      # True
+
+cache = {config: "loaded"}              # قابل استفاده به‌عنوان کلید دیکشنری!
+# config["theme"] = "light"             # TypeError!
 ```
 
 ---

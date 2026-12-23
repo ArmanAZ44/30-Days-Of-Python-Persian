@@ -1,7 +1,7 @@
 <div align="center">
   <img src="../assets/lesson_banner.png" alt="۳۰ روز یادگیری پایتون" width="100%" />
   <h1>روز 15: خطاها و عیب‌یابی در پایتون</h1>
-  <p><sub>نسخه فارسی بهبودیافته بر پایه <a href="https://github.com/Asabeneh/30-Days-Of-Python">30-Days-Of-Python</a> اثر Asabeneh Yetayeh · به‌روزرسانی‌شده برای Python 3.14+</sub></p>
+  <p><sub>نسخه فارسی بهبودیافته بر پایه <a href="https://github.com/Asabeneh/30-Days-Of-Python">30-Days-Of-Python</a> اثر Asabeneh Yetayeh · به‌روزرسانی‌شده برای Python 3.15.3</sub></p>
 </div>
 
 <div align="center" dir="rtl">
@@ -455,6 +455,25 @@ ZeroDivisionError: division by zero
 - با رابط دیباگر خارجی ایمن (**PEP 768**)، ابزارها و `pdb` می‌توانند بدون توقف یا راه‌اندازی مجدد، به یک پردازه پایتونی در حال اجرا متصل شوند.
 
 </div>
+
+---
+
+---
+
+<div dir="rtl" align="right">
+
+**🆕 جدید در پایتون ۳.۱۵ — پیام‌های خطای دقیق‌تر و پروفایلر Tachyon (PEP 799):**
+
+- پیشنهادهای اصلاح در پیام‌های خطای پایتون ۳.۱۵ اکنون **ویژگی‌های تودرتو (nested attributes) و نام‌های اشتباه متدها** را هم پوشش می‌دهند.
+- پکیج جدید **`profiling`** اضافه شده است: `profiling.tracing` (جایگزین سازمان‌یافته `cProfile`؛ ماژول قدیمی `profile` منسوخ شده و در ۳.۱۷ حذف می‌شود) و **`profiling.sampling` (معروف به Tachyon)** — یک پروفایلر آماری بسیار سبک که می‌تواند حتی بدون ری‌استارت کردن به پردازه‌های زنده متصل شود:
+
+</div>
+
+```bash
+python3 -m profiling.sampling run app.py
+python3 -m profiling.sampling attach <PID> --live
+python3 -m profiling.sampling run app.py --mode cpu --flamegraph -o profile.html
+```
 
 ---
 

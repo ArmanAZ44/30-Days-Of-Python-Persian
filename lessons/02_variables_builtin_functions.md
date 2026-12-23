@@ -1,7 +1,7 @@
 <div align="center">
   <img src="../assets/lesson_banner.png" alt="۳۰ روز یادگیری پایتون" width="100%" />
   <h1>روز 02: متغیرها و توابع داخلی</h1>
-  <p><sub>نسخه فارسی بهبودیافته بر پایه <a href="https://github.com/Asabeneh/30-Days-Of-Python">30-Days-Of-Python</a> اثر Asabeneh Yetayeh · به‌روزرسانی‌شده برای Python 3.14+</sub></p>
+  <p><sub>نسخه فارسی بهبودیافته بر پایه <a href="https://github.com/Asabeneh/30-Days-Of-Python">30-Days-Of-Python</a> اثر Asabeneh Yetayeh · به‌روزرسانی‌شده برای Python 3.15.3</sub></p>
 </div>
 
 <div align="center" dir="rtl">
@@ -325,6 +325,8 @@ print(first_name_to_list)            # ['A', 's', 'a', 'b', 'e', 'n', 'e', 'h']
 | `zip()` | جفت‌کردن هم‌زمان چند دنباله | `zip(names, scores)` |
 | `abs()` / `round()` | قدر مطلق و گرد کردن | `round(3.14159, 2)` |
 | `help()` / `dir()` | راهنما و فهرست ویژگی‌های یک شیء | `dir(str)` |
+| `frozendict()` | دیکشنری تغییرناپذیر و قابل هش (**جدید در ۳.۱۵**) | `frozendict({'a': 1})` |
+| `sentinel()` | ساخت نشانه یکتا به‌جای `object()` (**جدید در ۳.۱۵**) | `MISSING = sentinel('MISSING')` |
 
 **نکته فارسی:** پایتون ۳ از یونیکد (UTF-8) پشتیبانی کامل دارد؛ بنابراین رشته‌های فارسی مثل `city = 'تهران'` بدون مشکل ذخیره و چاپ می‌شوند. با این حال بهتر است **نام متغیرها و توابع را به انگلیسی و با سبک `snake_case`** بنویسید تا کد استاندارد و قابل‌حمل باشد.
 

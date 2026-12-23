@@ -6,7 +6,7 @@
   <a href="./lessons/01_introduction.md">
     <img src="https://img.shields.io/badge/Start-Day_01-2563EB?style=for-the-badge&logo=python&logoColor=white" alt="Start Day 01">
   </a>
-  <img src="https://img.shields.io/badge/Python-3.14+-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.14+">
+  <img src="https://img.shields.io/badge/Python-3.15.3-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.15.3">
   <img src="https://img.shields.io/badge/Language-Persian-10B981?style=for-the-badge" alt="Language: Persian">
   <img src="https://img.shields.io/badge/Lessons-30_Days-F59E0B?style=for-the-badge" alt="30 Lessons">
   <a href="https://github.com/Asabeneh/30-Days-Of-Python">
@@ -42,8 +42,8 @@
 | :--- | :--- | :--- |
 | **چیدمان فارسی (RTL)** | متن‌ها و علائم نگارشی در هم ریخته، نماد `<<<` به‌جای `>>>` | چیدمان استاندارد `dir="rtl"` برای متن‌های فارسی در کنار نمایش **LTR دقیق** برای بلوک‌های کد |
 | **رفع خطاهای نگارشی و Markdown** | بیش از ۲۰ بلوک کد باز/چسبیده، HTML شکسته‌شده، تیترهای چسبیده | بررسی خودکار همه ۳۰ درس: **۱۰۰٪ بلوک‌های کد متوازن**، لینک‌های داخلی سالم و فهرست مطالب دقیق |
-| **تصاویر و نمودارها** | نمودارهای قدیمی انگلیسی (با غلط املایی و فلگ‌های JS در Regex) و حذف ۱۳ نمودار در روزهای ۲ تا ۶ | **بازگردانی و بازطراحی ۲۸ تصویر و پوستر آموزشی تمام‌فارسی** با تم تیره یکپارچه و فونت وزیرمتن (شامل پوستر **ویژگی‌های پایتون ۳.۱۴**) |
-| **به‌روزرسانی فنی (Python 3.14+)** | ارجاع به Python 3.7، تابع حذف‌شده `file()`، API مرده و Heroku | افزودن نکات **Python 3.14**: `t-strings` (PEP 750)، ارزیابی تأخیری Type Hints (PEP 649/749)، `except A, B:` (PEP 758)، `compression.zstd` (PEP 784)، `pathlib.copy/move`، `date.strptime`، `uuid7`، PyREPL رنگی و `free-threading` (PEP 779) |
+| **تصاویر و نمودارها** | نمودارهای قدیمی انگلیسی (با غلط املایی و فلگ‌های JS در Regex) و حذف ۱۳ نمودار در روزهای ۲ تا ۶ | **بازگردانی و بازطراحی ۲۹ تصویر و پوستر آموزشی تمام‌فارسی** با تم تیره یکپارچه و فونت وزیرمتن (شامل پوسترهای **پایتون ۳.۱۵.۳** و **۳.۱۴**) |
+| **به‌روزرسانی فنی (Python 3.15.3)** | ارجاع به Python 3.7، تابع حذف‌شده `file()`، API مرده و Heroku | به‌روزرسانی کامل به **Python 3.15.3**: `lazy import` (PEP 810)، `UTF-8` پیش‌فرض (PEP 686)، `frozendict` (PEP 814)، `sentinel` (PEP 661)، Unpacking در Comprehension (PEP 798)، پروفایلر Tachyon (PEP 799) و همه امکانات ۳.۱۴ (`t-strings`، ارزیابی تأخیری Type Hints، `except A, B:`، `compression.zstd`) |
 | **امنیت و کدنویسی درست** | رشته اتصال دارای رمز نمونه در MongoDB، نبود `encoding='utf-8'` | جایگزینی با متغیر محیطی `os.environ.get('MONGODB_URI')` و اصلاح پروژه نمونه Flask |
 | **محتوای ویژه فارسی‌زبانان** | فقط ترجمه تحت‌اللفظی متن انگلیسی | افزودن **نرمال‌سازی حروف فارسی**، **تاریخ شمسی (`jdatetime`)**، **Regex فارسی و شماره موبایل ایران** و نکته **UTF-8** |
 | **ساختار تمیز و سبک** | پوشه‌های متعدد زبان‌های دیگر + حدود ۵۴ مگابایت داده بلااستفاده | **فقط فارسی**، حذف کامل تبلیغات و اسپانسرها، نگه‌داری فقط داده‌های مورد نیاز |
@@ -57,10 +57,10 @@
   <img src="./assets/roadmap.png" alt="نقشه راه ۳۰ روزه یادگیری پایتون" width="100%" />
 </p>
 
-## جدید در پایتون ۳.۱۴
+## جدید در پایتون ۳.۱۵.۳
 
 <p align="center">
-  <img src="./assets/python_314_features.png" alt="۶ ویژگی شاخص پایتون ۳.۱۴" width="100%" />
+  <img src="./assets/python_315_features.png" alt="۶ ویژگی شاخص پایتون ۳.۱۵.۳" width="100%" />
 </p>
 
 ## نمونه تصویرسازی‌های آموزشی اختصاصی
