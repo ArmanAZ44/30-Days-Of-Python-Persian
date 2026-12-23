@@ -1,7 +1,7 @@
 <div align="center">
   <img src="../assets/lesson_banner.png" alt="۳۰ روز یادگیری پایتون" width="100%" />
   <h1>روز 28: آشنایی با API و HTTP</h1>
-  <p><sub>نسخه فارسی بهبودیافته بر پایه <a href="https://github.com/Asabeneh/30-Days-Of-Python">30-Days-Of-Python</a> اثر Asabeneh Yetayeh · به‌روزرسانی‌شده برای Python 3.12+</sub></p>
+  <p><sub>نسخه فارسی بهبودیافته بر پایه <a href="https://github.com/Asabeneh/30-Days-Of-Python">30-Days-Of-Python</a> اثر Asabeneh Yetayeh · به‌روزرسانی‌شده برای Python 3.14+</sub></p>
 </div>
 
 <div align="center" dir="rtl">
@@ -178,6 +178,22 @@ curl -i https://restcountries.com/v3.1/name/iran
 همچنین برای توسعه APIهای مدرن و سریع در پایتون، پس از یادگیری Flask حتماً نگاهی به **FastAPI** (با مستندات خودکار Swagger UI) بیندازید!
 
 </div>
+
+---
+
+---
+
+<div dir="rtl" align="right">
+
+**🆕 نکته پایتون ۳.۱۴ — نمایش رنگی JSON در ترمینال:**
+
+در پایتون ۳.۱۴ ماژول `json` خط فرمان از **خروجی رنگی** پشتیبانی می‌کند و برای بررسی سریع پاسخ‌های API بسیار خواناتر شده است:
+
+</div>
+
+```bash
+curl -s https://restcountries.com/v3.1/name/iran | python3 -m json
+```
 
 ---
 

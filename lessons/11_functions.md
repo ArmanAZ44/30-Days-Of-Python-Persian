@@ -1,7 +1,7 @@
 <div align="center">
   <img src="../assets/lesson_banner.png" alt="۳۰ روز یادگیری پایتون" width="100%" />
   <h1>روز 11: توابع (Functions)</h1>
-  <p><sub>نسخه فارسی بهبودیافته بر پایه <a href="https://github.com/Asabeneh/30-Days-Of-Python">30-Days-Of-Python</a> اثر Asabeneh Yetayeh · به‌روزرسانی‌شده برای Python 3.12+</sub></p>
+  <p><sub>نسخه فارسی بهبودیافته بر پایه <a href="https://github.com/Asabeneh/30-Days-Of-Python">30-Days-Of-Python</a> اثر Asabeneh Yetayeh · به‌روزرسانی‌شده برای Python 3.14+</sub></p>
 </div>
 
 <div align="center" dir="rtl">
@@ -527,6 +527,32 @@ def calculate_bmi(weight_kg: float, height_m: float) -> float:
 **هشدار:** هرگز از مقدار پیش‌فرض قابل‌تغییر مثل `def f(items=[]):` استفاده نکنید؛ به جای آن `items=None` بگذارید و داخل تابع لیست جدید بسازید.
 
 </div>
+
+---
+
+---
+
+<div dir="rtl" align="right">
+
+**🆕 جدید در پایتون ۳.۱۴ — ارزیابی تأخیری Type Hints (PEP 649 و PEP 749):**
+
+در پایتون ۳.۱۴ دیگر راهنماهای نوع (Annotations) هنگام تعریف تابع یا کلاس فوراً ارزیابی نمی‌شوند؛ بنابراین برای ارجاع به کلاس‌ها یا انواعی که کمی پایین‌تر تعریف می‌شوند، **نیازی به کوتیشن یا `from __future__ import annotations` نیست**. همچنین ماژول جدید `annotationlib` امکان خواندن annotationها در سه قالب `Format.VALUE`، `Format.FORWARDREF` و `Format.STRING` را فراهم می‌کند:
+
+</div>
+
+```python
+import annotationlib
+
+def find_user(user_id: int) -> UserProfile | None:
+    return None
+
+class UserProfile:
+    def __init__(self, name: str) -> None:
+        self.name = name
+
+print(annotationlib.get_annotations(find_user, format=annotationlib.Format.VALUE))
+# {'user_id': <class 'int'>, 'return': <class '__main__.UserProfile'> | None}
+```
 
 ---
 

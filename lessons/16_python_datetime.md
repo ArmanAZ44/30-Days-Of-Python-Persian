@@ -1,7 +1,7 @@
 <div align="center">
   <img src="../assets/lesson_banner.png" alt="۳۰ روز یادگیری پایتون" width="100%" />
   <h1>روز 16: تاریخ و زمان در پایتون</h1>
-  <p><sub>نسخه فارسی بهبودیافته بر پایه <a href="https://github.com/Asabeneh/30-Days-Of-Python">30-Days-Of-Python</a> اثر Asabeneh Yetayeh · به‌روزرسانی‌شده برای Python 3.12+</sub></p>
+  <p><sub>نسخه فارسی بهبودیافته بر پایه <a href="https://github.com/Asabeneh/30-Days-Of-Python">30-Days-Of-Python</a> اثر Asabeneh Yetayeh · به‌روزرسانی‌شده برای Python 3.14+</sub></p>
 </div>
 
 <div align="center" dir="rtl">
@@ -262,6 +262,26 @@ print(now_tehran.strftime("%Y/%m/%d - %H:%M:%S"))
 همچنین برای منطقه زمانی میلادی در پایتون ۳.۹+ از ماژول استاندارد `zoneinfo` استفاده کنید: `ZoneInfo("Asia/Tehran")`.
 
 </div>
+
+---
+
+---
+
+<div dir="rtl" align="right">
+
+**🆕 جدید در پایتون ۳.۱۴ — متدهای `date.strptime()` و `time.strptime()`:**
+
+دیگر نیازی نیست برای تبدیل رشته تاریخ به `date` بنویسید `datetime.strptime(...).date()`! در پایتون ۳.۱۴ این متدها مستقیماً روی `date` و `time` اضافه شده‌اند:
+
+</div>
+
+```python
+from datetime import date, time
+
+d = date.strptime("2026-12-23", "%Y-%m-%d")
+t = time.strptime("19:30:00", "%H:%M:%S")
+print(d, t)  # 2026-12-23 19:30:00
+```
 
 ---
 

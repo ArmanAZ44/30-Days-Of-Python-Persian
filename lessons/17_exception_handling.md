@@ -1,7 +1,7 @@
 <div align="center">
   <img src="../assets/lesson_banner.png" alt="۳۰ روز یادگیری پایتون" width="100%" />
   <h1>روز 17: مدیریت استثناءها (Exception Handling)</h1>
-  <p><sub>نسخه فارسی بهبودیافته بر پایه <a href="https://github.com/Asabeneh/30-Days-Of-Python">30-Days-Of-Python</a> اثر Asabeneh Yetayeh · به‌روزرسانی‌شده برای Python 3.12+</sub></p>
+  <p><sub>نسخه فارسی بهبودیافته بر پایه <a href="https://github.com/Asabeneh/30-Days-Of-Python">30-Days-Of-Python</a> اثر Asabeneh Yetayeh · به‌روزرسانی‌شده برای Python 3.14+</sub></p>
 </div>
 
 <div align="center" dir="rtl">
@@ -374,6 +374,38 @@ print(fruits_and_veges)
 </td>
 </tr>
 </table>
+
+</div>
+
+---
+
+<div dir="rtl" align="right">
+
+**🆕 جدید در پایتون ۳.۱۴ — بهبودهای مدیریت استثناء (PEP 758 و PEP 765):**
+
+1. **حذف پرانتز در `except` چندگانه (PEP 758):** وقتی از `as` استفاده نمی‌کنید، دیگر نیازی به پرانتز نیست (اگر `as` داشته باشید پرانتز همچنان الزامی است):
+
+</div>
+
+```python
+try:
+    risky_operation()
+except TimeoutError, ConnectionRefusedError:  # مجاز در Python 3.14+
+    print("خطای ارتباط شبکه")
+
+# هنگام استفاده از as همچنان پرانتز لازم است:
+# except (TimeoutError, ConnectionRefusedError) as exc:
+```
+
+<div dir="rtl" align="right">
+
+2. **هشدار خروج از `finally` (PEP 765):** استفاده از `return`، `break` یا `continue` که باعث خروج از بلوک `finally` شود در CPython 3.14 یک `SyntaxWarning` صادر می‌کند؛ چون ممکن است خطاهای مهم را بی‌صدا پنهان کند!
+
+</div>
+
+---
+
+<div dir="rtl">
 
 ## تمرین‌ها: روز ۱۷
 

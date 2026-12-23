@@ -1,7 +1,7 @@
 <div align="center">
   <img src="../assets/lesson_banner.png" alt="۳۰ روز یادگیری پایتون" width="100%" />
   <h1>روز 21: کلاس‌ها، اشیاء و شیءگرایی (OOP)</h1>
-  <p><sub>نسخه فارسی بهبودیافته بر پایه <a href="https://github.com/Asabeneh/30-Days-Of-Python">30-Days-Of-Python</a> اثر Asabeneh Yetayeh · به‌روزرسانی‌شده برای Python 3.12+</sub></p>
+  <p><sub>نسخه فارسی بهبودیافته بر پایه <a href="https://github.com/Asabeneh/30-Days-Of-Python">30-Days-Of-Python</a> اثر Asabeneh Yetayeh · به‌روزرسانی‌شده برای Python 3.14+</sub></p>
 </div>
 
 <div align="center" dir="rtl">
@@ -387,6 +387,28 @@ class Student:
 
 s = Student("سارا", "اصفهان", 19.5)
 print(s)  # Student(name='سارا', city='اصفهان', score=19.5)
+```
+
+---
+
+---
+
+<div dir="rtl" align="right">
+
+**🆕 جدید در پایتون ۳.۱۴ — ارجاع به خودِ کلاس بدون کوتیشن (PEP 649 / 749):**
+
+در پایتون ۳.۱۳ و قبل‌تر، نوشتن نام یک کلاس داخل بدنه خودش در Type Hint خطای `NameError` می‌داد مگر آن را داخل کوتیشن می‌گذاشتید. در **پایتون ۳.۱۴** این کد مستقیماً اجرا می‌شود:
+
+</div>
+
+```python
+class Node:
+    def __init__(self, value: int, next: Node | None = None) -> None:
+        self.value = value
+        self.next = next
+
+head = Node(10, Node(20))
+print(head.value, head.next.value)  # 10 20
 ```
 
 ---

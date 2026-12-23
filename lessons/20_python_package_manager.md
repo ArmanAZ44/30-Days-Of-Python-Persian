@@ -1,7 +1,7 @@
 <div align="center">
   <img src="../assets/lesson_banner.png" alt="۳۰ روز یادگیری پایتون" width="100%" />
   <h1>روز 20: مدیریت بسته‌ها با pip</h1>
-  <p><sub>نسخه فارسی بهبودیافته بر پایه <a href="https://github.com/Asabeneh/30-Days-Of-Python">30-Days-Of-Python</a> اثر Asabeneh Yetayeh · به‌روزرسانی‌شده برای Python 3.12+</sub></p>
+  <p><sub>نسخه فارسی بهبودیافته بر پایه <a href="https://github.com/Asabeneh/30-Days-Of-Python">30-Days-Of-Python</a> اثر Asabeneh Yetayeh · به‌روزرسانی‌شده برای Python 3.14+</sub></p>
 </div>
 
 <div align="center" dir="rtl">
@@ -520,6 +520,22 @@ Type "help", "copyright", "credits" or "license" for more information.
 </td>
 </tr>
 </table>
+
+</div>
+
+---
+
+<div dir="rtl" align="right">
+
+**🆕 نکته پایتون ۳.۱۴ — شناسه‌های یکتای `uuid6`، `uuid7` و `uuid8`:**
+
+در پایتون ۳.۱۴ ماژول استاندارد `uuid` اکنون از نسخه‌های ۶ تا ۸ پشتیبانی می‌کند (`uuid.uuid7()` برای تولید شناسه‌های یکتای تصادفیِ **مرتب‌شونده بر اساس زمان** عالی است و برای کلیدهای دیتابیس و لاگ‌ها کاربرد فراوان دارد). همچنین بسته‌های اصلی داده مانند NumPy، Pandas، SciPy و Pillow چرخ‌های آماده (wheels) برای Python 3.14 ارائه می‌کنند.
+
+</div>
+
+---
+
+<div dir="rtl">
 
 ## تمرین‌ها: روز ۲۰
 

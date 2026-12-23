@@ -1,7 +1,7 @@
 <div align="center">
   <img src="../assets/lesson_banner.png" alt="۳۰ روز یادگیری پایتون" width="100%" />
   <h1>روز 19: کار با فایل‌ها (JSON, CSV, XML)</h1>
-  <p><sub>نسخه فارسی بهبودیافته بر پایه <a href="https://github.com/Asabeneh/30-Days-Of-Python">30-Days-Of-Python</a> اثر Asabeneh Yetayeh · به‌روزرسانی‌شده برای Python 3.12+</sub></p>
+  <p><sub>نسخه فارسی بهبودیافته بر پایه <a href="https://github.com/Asabeneh/30-Days-Of-Python">30-Days-Of-Python</a> اثر Asabeneh Yetayeh · به‌روزرسانی‌شده برای Python 3.14+</sub></p>
 </div>
 
 <div align="center" dir="rtl">
@@ -520,6 +520,33 @@ with open("person_fa.json", "w", encoding="utf-8") as f:
 و برای مسیرهای فایل در پروژه‌های مدرن، استفاده از `pathlib.Path` بسیار تمیزتر و مستقل از سیستم‌عامل است.
 
 </div>
+
+---
+
+---
+
+<div dir="rtl" align="right">
+
+**🆕 جدید در پایتون ۳.۱۴ — فشرده‌سازی Zstandard و متدهای جدید `pathlib`:**
+
+- **ماژول `compression.zstd` (PEP 784):** پشتیبانی داخلی از الگوریتم سریع و کم‌حجم Zstandard بدون نیاز به نصب بسته خارجی! همچنین از پایتون ۳.۱۴ مسیرهای واردکردن ترجیحی `compression.gzip`، `compression.zlib`، `compression.bz2` و `compression.lzma` اضافه شده‌اند.
+- **عملیات فایل ساده‌تر در `pathlib`:** متدهای `copy()`، `copy_into()`، `move()` و `move_into()` مستقیماً به `Path` اضافه شده‌اند و ویژگی `Path.info` اطلاعات نوع فایل را کش می‌کند.
+
+</div>
+
+```python
+from compression import zstd
+from pathlib import Path
+
+raw = "سلام پایتون ۳.۱۴! ".encode("utf-8") * 50
+compressed = zstd.compress(raw)
+print(f"اصلی: {len(raw)} بایت | فشرده: {len(compressed)} بایت")
+print(zstd.decompress(compressed)[:30].decode("utf-8", errors="ignore"))
+
+# کپی و جابه‌جایی بدون نیاز به shutil (Python 3.14+)
+# Path("notes.txt").copy("notes_backup.txt")
+# Path("notes_backup.txt").move("archive/notes_backup.txt")
+```
 
 ---
 

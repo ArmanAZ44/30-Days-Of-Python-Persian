@@ -197,6 +197,40 @@ python3 -m http.server 8000        # سرور سریع فایل روی پورت 
 
 <div dir="rtl">
 
+## ۱۰. ویژگی‌های کلیدی جدید در پایتون ۳.۱۴
+
+![۶ ویژگی شاخص پایتون ۳.۱۴](../assets/python_314_features.png)
+
+</div>
+
+```python
+# 1) رشته‌های قالبی (t-strings | PEP 750)
+from string.templatelib import Template
+tmpl: Template = t"سلام {name}"
+
+# 2) حذف پرانتز در except چندگانه بدون as (PEP 758)
+# except TimeoutError, ConnectionRefusedError:
+#     ...
+
+# 3) ارزیابی تأخیری Type Hints بدون کوتیشن (PEP 649 / 749)
+class Node:
+    def __init__(self, value: int, next: Node | None = None) -> None:
+        self.value = value
+        self.next = next
+
+# 4) تاریخ و زمان ساده‌تر و شناسه‌های مرتب‌شونده
+from datetime import date
+import uuid
+today = date.strptime("2026-12-23", "%Y-%m-%d")
+sortable_id = uuid.uuid7()
+
+# 5) فشرده‌سازی Zstandard و کپی/جابه‌جایی با pathlib (PEP 784)
+from compression import zstd
+packed = zstd.compress(b"hello python 3.14")
+```
+
+<div dir="rtl">
+
 ---
 
 [→ بازگشت به فهرست دوره](../README.md)

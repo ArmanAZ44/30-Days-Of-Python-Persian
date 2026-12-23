@@ -1,7 +1,7 @@
 <div align="center">
   <img src="../assets/lesson_banner.png" alt="۳۰ روز یادگیری پایتون" width="100%" />
   <h1>روز 04: رشته‌ها (Strings)</h1>
-  <p><sub>نسخه فارسی بهبودیافته بر پایه <a href="https://github.com/Asabeneh/30-Days-Of-Python">30-Days-Of-Python</a> اثر Asabeneh Yetayeh · به‌روزرسانی‌شده برای Python 3.12+</sub></p>
+  <p><sub>نسخه فارسی بهبودیافته بر پایه <a href="https://github.com/Asabeneh/30-Days-Of-Python">30-Days-Of-Python</a> اثر Asabeneh Yetayeh · به‌روزرسانی‌شده برای Python 3.14+</sub></p>
 </div>
 
 <div align="center" dir="rtl">
@@ -737,7 +737,7 @@ print(challenge.startswith('thirty')) # False
 
 **💡 نکته**
 
-**نکته ویژه فارسی‌زبانان — کار با رشته‌های فارسی و f-string در Python 3.12+:**
+**نکته ویژه فارسی‌زبانان — کار با رشته‌های فارسی و f-string در Python 3.14+:**
 در بسیاری از متن‌های فارسی وب، حروف عربی `ي` و `ك` به جای `ی` و `ک` فارسی وجود دارند. همچنین اعداد ممکن است فارسی (`۱۲۳`) باشند. قبل از مقایسه یا جست‌وجو، بهتر است متن را یکسان‌سازی (Normalize) کنید:
 
 </div>
@@ -765,6 +765,37 @@ print(normalize_fa("كلاس پایتون عالي است"))
 همچنین از **Python 3.12** به بعد، درون `{}` در f-string می‌توان از کوتیشن هم‌نوع و بک‌اسلش هم استفاده کرد (مثلاً `f"نام: {person['name']}"`).
 
 </div>
+
+---
+
+---
+
+<div dir="rtl" align="right">
+
+**🆕 جدید در پایتون ۳.۱۴ — رشته‌های قالبی (`t-strings` | PEP 750):**
+
+پایتون ۳.۱۴ پیشوند جدید `t"..."` را معرفی کرد که شبیه `f-string` نوشته می‌شود، اما به‌جای برگرداندن مستقیم یک `str`، یک شیء ساختاریافته `Template` از ماژول `string.templatelib` می‌سازد. این شیء متن ثابت (`strings`) و مقادیر جایگذاری‌شده (`interpolations`) را جدا نگه می‌دارد تا کتابخانه‌ها بتوانند ورودی کاربر را پیش از ترکیب، **ایمن‌سازی (Escape)** کنند (مثلاً جلوگیری از XSS در HTML یا SQL Injection):
+
+</div>
+
+```python
+import html
+from string.templatelib import Interpolation, Template
+
+def safe_html(template: Template) -> str:
+    parts = []
+    for item in template:
+        if isinstance(item, Interpolation):
+            parts.append(html.escape(str(item.value)))
+        else:
+            parts.append(item)
+    return "".join(parts)
+
+user_input = "<script>alert('xss')</script>"
+t = t"<p>سلام {user_input}!</p>"
+print(safe_html(t))
+# <p>سلام &lt;script&gt;alert(&#x27;xss&#x27;)&lt;/script&gt;!</p>
+```
 
 ---
 

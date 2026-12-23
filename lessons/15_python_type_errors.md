@@ -1,7 +1,7 @@
 <div align="center">
   <img src="../assets/lesson_banner.png" alt="۳۰ روز یادگیری پایتون" width="100%" />
   <h1>روز 15: خطاها و عیب‌یابی در پایتون</h1>
-  <p><sub>نسخه فارسی بهبودیافته بر پایه <a href="https://github.com/Asabeneh/30-Days-Of-Python">30-Days-Of-Python</a> اثر Asabeneh Yetayeh · به‌روزرسانی‌شده برای Python 3.12+</sub></p>
+  <p><sub>نسخه فارسی بهبودیافته بر پایه <a href="https://github.com/Asabeneh/30-Days-Of-Python">30-Days-Of-Python</a> اثر Asabeneh Yetayeh · به‌روزرسانی‌شده برای Python 3.14+</sub></p>
 </div>
 
 <div align="center" dir="rtl">
@@ -441,6 +441,24 @@ ZeroDivisionError: division by zero
 </td>
 </tr>
 </table>
+
+</div>
+
+---
+
+<div dir="rtl" align="right">
+
+**🆕 جدید در پایتون ۳.۱۴ — خطایابی هوشمندانه‌تر، خروجی رنگی و دیباگ از راه دور:**
+
+- پیام‌های خطای پایتون ۳.۱۴ دقیق‌تر شده‌اند (مثلاً پیشنهاد اصلاح غلط املایی کلمات کلیدی مانند `whille` ← `while`، پیام اختصاصی برای `elif` بعد از `else` و تشخیص پیشوندهای ناسازگار رشته).
+- ابزارهای خط فرمان استاندارد `unittest`، `argparse`، `json` و `calendar` اکنون از **خروجی رنگی** پشتیبانی می‌کنند.
+- با رابط دیباگر خارجی ایمن (**PEP 768**)، ابزارها و `pdb` می‌توانند بدون توقف یا راه‌اندازی مجدد، به یک پردازه پایتونی در حال اجرا متصل شوند.
+
+</div>
+
+---
+
+<div dir="rtl">
 
 ## 💻 تمرین‌ها: روز ۱۵
 

@@ -1,7 +1,7 @@
 <div align="center">
   <img src="../assets/lesson_banner.png" alt="۳۰ روز یادگیری پایتون" width="100%" />
   <h1>روز 01: مقدمه و شروع کار</h1>
-  <p><sub>نسخه فارسی بهبودیافته بر پایه <a href="https://github.com/Asabeneh/30-Days-Of-Python">30-Days-Of-Python</a> اثر Asabeneh Yetayeh · به‌روزرسانی‌شده برای Python 3.12+</sub></p>
+  <p><sub>نسخه فارسی بهبودیافته بر پایه <a href="https://github.com/Asabeneh/30-Days-Of-Python">30-Days-Of-Python</a> اثر Asabeneh Yetayeh · به‌روزرسانی‌شده برای Python 3.14+</sub></p>
 </div>
 
 <div align="center" dir="rtl">
@@ -95,7 +95,7 @@ python --version
 <div dir="rtl">
 
 ![Python Version](../images/python_versio.png)
-در تصویر بالا نسخه قدیمی *پایتون ۳.۷.۵* نمایش داده شده است، اما امروزه توصیه می‌شود از **پایتون ۳.۱۲ یا جدیدتر** استفاده کنید. اگر نسخه پایتون در ترمینال چاپ شد، یعنی پایتون با موفقیت نصب شده است!
+در تصویر بالا نسخه قدیمی *پایتون ۳.۷.۵* نمایش داده شده است، اما امروزه توصیه می‌شود از **پایتون ۳.۱۴ یا جدیدتر** استفاده کنید. اگر نسخه پایتون در ترمینال چاپ شد، یعنی پایتون با موفقیت نصب شده است!
 
 ### شل پایتون
 
@@ -450,7 +450,7 @@ sudo apt update && sudo apt install python3 python3-pip python3-venv
 
 <div dir="rtl" align="right">
 
-در ویندوز هنگام نصب از [python.org](https://www.python.org/downloads/) حتماً تیک گزینه **Add python.exe to PATH** را بزنید. در این دوره از قابلیت‌های **Python 3.12+** استفاده می‌کنیم (البته اکثر مثال‌ها روی Python 3.10 به بالا اجرا می‌شوند).
+در ویندوز هنگام نصب از [python.org](https://www.python.org/downloads/) حتماً تیک گزینه **Add python.exe to PATH** را بزنید. در این دوره از قابلیت‌های **Python 3.14+** استفاده می‌کنیم (البته اکثر مثال‌ها روی Python 3.10 به بالا اجرا می‌شوند).
 
 برای راهنمای کامل نصب در ویندوز، macOS و لینوکس، فایل [راهنمای آماده‌سازی محیط](../docs/setup_guide.md) را ببینید.
 

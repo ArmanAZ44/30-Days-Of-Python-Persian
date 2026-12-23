@@ -1,7 +1,7 @@
 <div align="center">
   <img src="../assets/lesson_banner.png" alt="۳۰ روز یادگیری پایتون" width="100%" />
   <h1>روز 29: ساخت REST API با Flask</h1>
-  <p><sub>نسخه فارسی بهبودیافته بر پایه <a href="https://github.com/Asabeneh/30-Days-Of-Python">30-Days-Of-Python</a> اثر Asabeneh Yetayeh · به‌روزرسانی‌شده برای Python 3.12+</sub></p>
+  <p><sub>نسخه فارسی بهبودیافته بر پایه <a href="https://github.com/Asabeneh/30-Days-Of-Python">30-Days-Of-Python</a> اثر Asabeneh Yetayeh · به‌روزرسانی‌شده برای Python 3.14+</sub></p>
 </div>
 
 <div align="center" dir="rtl">
@@ -542,6 +542,22 @@ if __name__ == '__main__':
 </td>
 </tr>
 </table>
+
+</div>
+
+---
+
+<div dir="rtl" align="right">
+
+**🆕 نکته پایتون ۳.۱۴ برای توسعه‌دهندگان وب و API:**
+
+با معرفی **رشته‌های قالبی (`t-strings` | PEP 750)** در پایتون ۳.۱۴، کتابخانه‌های جدید وب و دیتابیس می‌توانند ورودی کاربر را به‌صورت ساختاری و ایمن در HTML یا کوئری‌های SQL پردازش کنند؛ همچنین `uuid.uuid7()` گزینه استانداردی برای ساخت شناسه‌های مرتب‌شونده بر اساس زمان در APIها است.
+
+</div>
+
+---
+
+<div dir="rtl">
 
 ## 💻 تمرینات: روز ۲۹
 
