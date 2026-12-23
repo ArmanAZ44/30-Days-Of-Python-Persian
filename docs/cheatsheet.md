@@ -51,6 +51,8 @@ print(f"متن برعکس: {'abc'[::-1]}") # cba
 
 ## ۳. ساختارهای داده
 
+![مقایسه ۴ ساختار داده اصلی پایتون](../assets/data_structures.png)
+
 </div>
 
 ```python
