@@ -503,18 +503,34 @@ print(do_something(square_number, 3)) # 27
 
 حالا زمان آن است که افکار خود را در مورد نویسنده و ۳۰روزپایتون بیان کنید. می‌توانید اظهارات خود را در این [لینک](https://testimonial-s3sw.onrender.com/) بگذارید.
 
+</div>
 
-> [!TIP]
-> **توصیه حرفه‌ای — Type Hints و Docstring:**
-> در پروژه‌های واقعی، نوشتن نوع پارامترها و خروجی (Type Hints) و توضیح کوتاه (Docstring) باعث می‌شود هم خودتان و هم ویرایشگرهایی مثل VS Code بهتر کد را درک کنند:
->
-> ```python
-> def calculate_bmi(weight_kg: float, height_m: float) -> float:
->     """شاخص توده بدنی (BMI) را محاسبه می‌کند."""
->     return round(weight_kg / (height_m ** 2), 2)
-> ```
->
-> **هشدار:** هرگز از مقدار پیش‌فرض قابل‌تغییر مثل `def f(items=[]):` استفاده نکنید؛ به جای آن `items=None` بگذارید و داخل تابع لیست جدید بسازید.
+---
+
+<div dir="rtl" align="right">
+
+**💡 نکته**
+
+**توصیه حرفه‌ای — Type Hints و Docstring:**
+در پروژه‌های واقعی، نوشتن نوع پارامترها و خروجی (Type Hints) و توضیح کوتاه (Docstring) باعث می‌شود هم خودتان و هم ویرایشگرهایی مثل VS Code بهتر کد را درک کنند:
+
+</div>
+
+```python
+def calculate_bmi(weight_kg: float, height_m: float) -> float:
+  """شاخص توده بدنی (BMI) را محاسبه می‌کند."""
+  return round(weight_kg / (height_m ** 2), 2)
+```
+
+<div dir="rtl" align="right">
+
+**هشدار:** هرگز از مقدار پیش‌فرض قابل‌تغییر مثل `def f(items=[]):` استفاده نکنید؛ به جای آن `items=None` بگذارید و داخل تابع لیست جدید بسازید.
+
+</div>
+
+---
+
+<div dir="rtl">
 
 ## 💻 تمرین‌ها: روز ۱۱
 

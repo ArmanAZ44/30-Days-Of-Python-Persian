@@ -737,19 +737,37 @@ db.students.drop()
 
 اکنون، ما کالکشن `students` را از پایگاه داده حذف کرده‌ایم.
 
+</div>
 
-> [!WARNING]
-> **امنیت رمز عبور و به‌روزرسانی PyMongo 4.x:**
-> - **هرگز** نام کاربری، رمز عبور یا `MONGODB_URI` واقعی را داخل کد یا GitHub قرار ندهید! همیشه آن را از **متغیر محیطی (Environment Variable)** یا فایل `.env` (اضافه‌شده در `.gitignore`) بخوانید:
->   ```python
->   import os
->   import pymongo
->
->   MONGODB_URI = os.environ["MONGODB_URI"]
->   client = pymongo.MongoClient(MONGODB_URI)
->   ```
-> - در **PyMongo 4.x** متدهای قدیمی `insert()`, `update()` و `remove()` حذف شده‌اند و فقط باید از `insert_one()` / `insert_many()`, `update_one()` / `update_many()` و `delete_one()` / `delete_many()` استفاده کنید.
-> - اگر در اتصال به Atlas خطای SSL/DNS یا محدودیت شبکه داشتید، می‌توانید MongoDB را به‌صورت محلی با **Docker** روی سیستم خودتان اجرا کنید: `docker run -d -p 27017:27017 --name mongo mongo:7`.
+---
+
+<div dir="rtl" align="right">
+
+**⚠️ هشدار**
+
+**امنیت رمز عبور و به‌روزرسانی PyMongo 4.x:**
+- **هرگز** نام کاربری، رمز عبور یا `MONGODB_URI` واقعی را داخل کد یا GitHub قرار ندهید! همیشه آن را از **متغیر محیطی (Environment Variable)** یا فایل `.env` (اضافه‌شده در `.gitignore`) بخوانید:
+
+</div>
+
+```python
+import os
+import pymongo
+
+MONGODB_URI = os.environ["MONGODB_URI"]
+client = pymongo.MongoClient(MONGODB_URI)
+```
+
+<div dir="rtl" align="right">
+
+- در **PyMongo 4.x** متدهای قدیمی `insert()`, `update()` و `remove()` حذف شده‌اند و فقط باید از `insert_one()` / `insert_many()`, `update_one()` / `update_many()` و `delete_one()` / `delete_many()` استفاده کنید.
+- اگر در اتصال به Atlas خطای SSL/DNS یا محدودیت شبکه داشتید، می‌توانید MongoDB را به‌صورت محلی با **Docker** روی سیستم خودتان اجرا کنید: `docker run -d -p 27017:27017 --name mongo mongo:7`.
+
+</div>
+
+---
+
+<div dir="rtl">
 
 ## 💻 تمرینات: روز ۲۷
 

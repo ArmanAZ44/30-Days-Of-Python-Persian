@@ -494,20 +494,36 @@ for child in root:
 
 🌕 شما در حال پیشرفت بزرگی هستید. شتاب خود را حفظ کنید، کار خوب را ادامه دهید. اکنون چند تمرین برای مغز و عضلات خود انجام دهید.
 
+</div>
 
-> [!IMPORTANT]
-> **نکته حیاتی برای فارسی‌زبانان در ویندوز — `encoding="utf-8"`:**
-> هنگام باز کردن یا ذخیره فایل‌های متنی، JSON و CSV فارسی، **همیشه** `encoding="utf-8"` را صراحتاً مشخص کنید تا با خطای `UnicodeDecodeError` یا به‌هم‌ریختگی حروف (مثل `Ø³Ù„Ø§Ù…`) روبه‌رو نشوید! همچنین برای ذخیره متن فارسی خوانا در JSON از `ensure_ascii=False` استفاده کنید:
->
-> ```python
-> import json
->
-> data = {"نام": "آرمان", "شهر": "تهران"}
-> with open("person_fa.json", "w", encoding="utf-8") as f:
->     json.dump(data, f, ensure_ascii=False, indent=2)
-> ```
->
-> و برای مسیرهای فایل در پروژه‌های مدرن، استفاده از `pathlib.Path` بسیار تمیزتر و مستقل از سیستم‌عامل است.
+---
+
+<div dir="rtl" align="right">
+
+**❗ نکته مهم**
+
+**نکته حیاتی برای فارسی‌زبانان در ویندوز — `encoding="utf-8"`:**
+هنگام باز کردن یا ذخیره فایل‌های متنی، JSON و CSV فارسی، **همیشه** `encoding="utf-8"` را صراحتاً مشخص کنید تا با خطای `UnicodeDecodeError` یا به‌هم‌ریختگی حروف (مثل `Ø³Ù„Ø§Ù…`) روبه‌رو نشوید! همچنین برای ذخیره متن فارسی خوانا در JSON از `ensure_ascii=False` استفاده کنید:
+
+</div>
+
+```python
+import json
+
+data = {"نام": "آرمان", "شهر": "تهران"}
+with open("person_fa.json", "w", encoding="utf-8") as f:
+  json.dump(data, f, ensure_ascii=False, indent=2)
+```
+
+<div dir="rtl" align="right">
+
+و برای مسیرهای فایل در پروژه‌های مدرن، استفاده از `pathlib.Path` بسیار تمیزتر و مستقل از سیستم‌عامل است.
+
+</div>
+
+---
+
+<div dir="rtl">
 
 ## 💻 تمرین‌ها: روز ۱۹
 

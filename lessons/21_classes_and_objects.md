@@ -363,23 +363,35 @@ Lidiya Teklemariam is 28 years old. She lives in Espoo, Finland.
 
 🌕 اکنون، شما با یک قدرت فوق‌العاده برنامه‌نویسی کاملاً شارژ شده‌اید. حالا برای مغز و عضلات خود چند تمرین انجام دهید.
 
+</div>
 
-> [!TIP]
-> **آشنایی سریع با `dataclass` (پایتون ۳.۷+):**
-> اگر کلاسی فقط برای نگهداری داده می‌سازید، با `@dataclass` دیگر نیازی به نوشتن دستی `__init__` و `__repr__` ندارید:
->
-> ```python
-> from dataclasses import dataclass
->
-> @dataclass
-> class Student:
->     name: str
->     city: str
->     score: float = 0.0
->
-> s = Student("سارا", "اصفهان", 19.5)
-> print(s)  # Student(name='سارا', city='اصفهان', score=19.5)
-> ```
+---
+
+<div dir="rtl" align="right">
+
+**💡 نکته**
+
+**آشنایی سریع با `dataclass` (پایتون ۳.۷+):**
+اگر کلاسی فقط برای نگهداری داده می‌سازید، با `@dataclass` دیگر نیازی به نوشتن دستی `__init__` و `__repr__` ندارید:
+
+</div>
+
+```python
+from dataclasses import dataclass
+
+@dataclass
+class Student:
+  name: str
+  city: str
+  score: float = 0.0
+
+s = Student("سارا", "اصفهان", 19.5)
+print(s)  # Student(name='سارا', city='اصفهان', score=19.5)
+```
+
+---
+
+<div dir="rtl">
 
 ## 💻 تمرین‌ها: روز ۲۱
 

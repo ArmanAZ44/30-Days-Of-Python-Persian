@@ -431,18 +431,34 @@ print(type((9.8, 3.14, 2.7)))    # Tuple
 ![Running python script](../images/running_python_script.png)
 🌕 **آفرین!** روز اول را با موفقیت به پایان رساندید. حالا با تمرین‌های زیر مفاهیم را در ذهن خود تثبیت کنید.
 
+</div>
 
-> [!TIP]
-> **نکته نصب در لینوکس و نسخه‌های جدید پایتون:**
-> در توزیع‌های مبتنی بر Ubuntu/Debian معمولاً پایتون از پیش نصب است. با دستور `python3 --version` نسخه آن را ببینید. اگر نصب نبود:
->
-> ```bash
-> sudo apt update && sudo apt install python3 python3-pip python3-venv
-> ```
->
-> در ویندوز هنگام نصب از [python.org](https://www.python.org/downloads/) حتماً تیک گزینه **Add python.exe to PATH** را بزنید. در این دوره از قابلیت‌های **Python 3.12+** استفاده می‌کنیم (البته اکثر مثال‌ها روی Python 3.10 به بالا اجرا می‌شوند).
->
-> برای راهنمای کامل نصب در ویندوز، macOS و لینوکس، فایل [راهنمای آماده‌سازی محیط](../docs/setup_guide.md) را ببینید.
+---
+
+<div dir="rtl" align="right">
+
+**💡 نکته**
+
+**نکته نصب در لینوکس و نسخه‌های جدید پایتون:**
+در توزیع‌های مبتنی بر Ubuntu/Debian معمولاً پایتون از پیش نصب است. با دستور `python3 --version` نسخه آن را ببینید. اگر نصب نبود:
+
+</div>
+
+```bash
+sudo apt update && sudo apt install python3 python3-pip python3-venv
+```
+
+<div dir="rtl" align="right">
+
+در ویندوز هنگام نصب از [python.org](https://www.python.org/downloads/) حتماً تیک گزینه **Add python.exe to PATH** را بزنید. در این دوره از قابلیت‌های **Python 3.12+** استفاده می‌کنیم (البته اکثر مثال‌ها روی Python 3.10 به بالا اجرا می‌شوند).
+
+برای راهنمای کامل نصب در ویندوز، macOS و لینوکس، فایل [راهنمای آماده‌سازی محیط](../docs/setup_guide.md) را ببینید.
+
+</div>
+
+---
+
+<div dir="rtl">
 
 ## 💻 تمرینات - روز ۱
 

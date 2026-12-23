@@ -156,16 +156,32 @@ GET، POST، PUT و DELETE متدهای درخواست HTTP هستند که ما
 
 4. DELETE: داده‌ها را حذف می‌کند.
 
+</div>
 
-> [!TIP]
-> **ابزارهای تست API در کنار Postman:**
-> علاوه بر Postman، می‌توانید از **Thunder Client** (افزونه سبک داخل VS Code)، **Bruno** (متن‌باز و محلی) یا دستور ساده `curl` در ترمینال استفاده کنید:
->
-> ```bash
-> curl -i https://restcountries.com/v3.1/name/iran
-> ```
->
-> همچنین برای توسعه APIهای مدرن و سریع در پایتون، پس از یادگیری Flask حتماً نگاهی به **FastAPI** (با مستندات خودکار Swagger UI) بیندازید!
+---
+
+<div dir="rtl" align="right">
+
+**💡 نکته**
+
+**ابزارهای تست API در کنار Postman:**
+علاوه بر Postman، می‌توانید از **Thunder Client** (افزونه سبک داخل VS Code)، **Bruno** (متن‌باز و محلی) یا دستور ساده `curl` در ترمینال استفاده کنید:
+
+</div>
+
+```bash
+curl -i https://restcountries.com/v3.1/name/iran
+```
+
+<div dir="rtl" align="right">
+
+همچنین برای توسعه APIهای مدرن و سریع در پایتون، پس از یادگیری Flask حتماً نگاهی به **FastAPI** (با مستندات خودکار Swagger UI) بیندازید!
+
+</div>
+
+---
+
+<div dir="rtl">
 
 ## 💻 تمرینات: روز ۲۸
 

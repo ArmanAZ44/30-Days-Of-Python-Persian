@@ -1332,12 +1332,20 @@ print(df[df['Ages'] < 120])
   </tbody>
 </table>
 
+<table width="100%">
+<tr>
+<td dir="rtl" align="right">
 
-> [!NOTE]
-> **نکته سازگاری با Pandas 2.x:**
-> - متد `df.append()` در Pandas 2.0 حذف شده است؛ به جای آن از `pd.concat([df1, df2], ignore_index=True)` استفاده کنید.
-> - برای خواندن فایل‌های CSV شامل متن فارسی، حتماً `encoding='utf-8'` (یا برای فایل‌های خروجی اکسل ویندوز `encoding='utf-8-sig'`) بدهید.
-> - فایل نمونه `weight-height.csv` در همین ریپازیتوری موجود است: [data/weight-height.csv](../data/weight-height.csv).
+**📝 توجه**
+
+**نکته سازگاری با Pandas 2.x:**
+- متد `df.append()` در Pandas 2.0 حذف شده است؛ به جای آن از `pd.concat([df1, df2], ignore_index=True)` استفاده کنید.
+- برای خواندن فایل‌های CSV شامل متن فارسی، حتماً `encoding='utf-8'` (یا برای فایل‌های خروجی اکسل ویندوز `encoding='utf-8-sig'`) بدهید.
+- فایل نمونه `weight-height.csv` در همین ریپازیتوری موجود است: [data/weight-height.csv](../data/weight-height.csv).
+
+</td>
+</tr>
+</table>
 
 ## تمرینات: روز ۲۵
 
