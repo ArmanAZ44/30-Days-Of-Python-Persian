@@ -167,3 +167,6 @@ python3 examples/helloworld.py
 </p>
 
 </div>
+
+> Tip: Before starting the lessons, run `python3 --version` to confirm Python is installed. If the command is not found, see the [setup guide](./docs/setup_guide.md).
+
